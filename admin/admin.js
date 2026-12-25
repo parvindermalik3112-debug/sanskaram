@@ -1461,6 +1461,15 @@
 
     // ---- Boot ----
     (async function init() {
+        const isFile = window.location.protocol === 'file:';
+        const isStaticLiveServer = ['5500', '5501', '5502'].includes(window.location.port);
+        if (isFile || isStaticLiveServer) {
+            showLogin();
+            const errEl = $('loginError');
+            errEl.innerHTML = 'You opened this page on a static preview server (no Python backend). Please open <a href="http://127.0.0.1:3000/admin" style="text-decoration:underline;font-weight:bold;">http://127.0.0.1:3000/admin</a> instead.';
+            errEl.hidden = false;
+            return;
+        }
         try {
             const me = await api('/api/auth/me');
             state.user = me.user;
