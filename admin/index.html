@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Sanskaram University</title>
+    <link rel="icon" type="image/png" href="/images/sanskaram-favicon.png">
+    <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+
+    <!-- Login View -->
+    <div id="loginView" class="login-wrapper">
+        <div class="login-card">
+            <div class="login-brand">
+                <img src="/images/sanskaram-favicon.png" alt="Sanskaram University Logo" id="loginLogo">
+                <div>
+                    <h1>Sanskaram University</h1>
+                    <p>Portal Administration</p>
+                </div>
+            </div>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Admin Email</label>
+                    <input type="email" id="loginEmail" required autocomplete="username" placeholder="Enter your admin email">
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" required autocomplete="current-password" placeholder="Enter your password">
+                </div>
+                <div id="loginError" class="alert alert-error" hidden></div>
+                <button type="submit" id="loginSubmitBtn" class="btn btn-primary btn-block">Sign In to Dashboard</button>
+            </form>
+            <div class="login-footer">
+                <a href="/">← Back to Public Website</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Authenticated App Shell -->
+    <div id="appShell" class="app-shell" hidden>
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-brand">
+                    <strong id="sidebarUniName">Sanskaram Admin</strong>
+                    <span>Control Panel</span>
+                </div>
+                <button type="button" class="mobile-close-btn" id="closeSidebarBtn" aria-label="Close menu">×</button>
+            </div>
+            <nav class="sidebar-nav" id="sidebarNav">
+                <button type="button" class="nav-item active" data-tab="overview">Overview</button>
+                <button type="button" class="nav-item" data-tab="people">People &amp; Faculty</button>
+                <button type="button" class="nav-item" data-tab="documents">PDFs &amp; Documents</button>
+                <button type="button" class="nav-item" data-tab="assignments">Assignments &amp; Materials</button>
+                <button type="button" class="nav-item" data-tab="news">News &amp; Events</button>
+                <button type="button" class="nav-item" data-tab="committees">Committees</button>
+                <button type="button" class="nav-item" data-tab="categories">Categories</button>
+                <button type="button" class="nav-item" data-tab="settings">Site Content &amp; Images</button>
+                <button type="button" class="nav-item" data-tab="messages">Contact Messages</button>
+                <button type="button" class="nav-item" data-tab="account">Account &amp; Security</button>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="/" target="_blank" rel="noopener" class="sidebar-link">↗ View Live Website</a>
+                <button type="button" id="logoutBtn" class="btn btn-outline-light btn-sm btn-block">Sign Out</button>
+            </div>
+        </aside>
+
+        <div class="main-area">
+            <header class="topbar">
+                <div class="topbar-left">
+                    <button type="button" class="menu-toggle" id="openSidebarBtn" aria-label="Open menu">☰</button>
+                    <h2 id="pageHeading">Overview</h2>
+                </div>
+                <div class="topbar-right">
+                    <span id="currentUserBadge" class="user-badge">Admin</span>
+                </div>
+            </header>
+
+            <main class="content-area" id="contentArea">
+                <div class="loading-box">Loading dashboard...</div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Reusable Form Modal -->
+    <div id="modalBackdrop" class="modal-backdrop" hidden>
+        <div class="modal-dialog" id="modalDialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <div class="modal-header">
+                <h3 id="modalTitle">Form</h3>
+                <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close">×</button>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Confirmation Dialog -->
+    <div id="confirmBackdrop" class="modal-backdrop" hidden>
+        <div class="modal-dialog modal-sm" role="alertdialog" aria-modal="true">
+            <div class="modal-header modal-header-danger">
+                <h3 id="confirmTitle">Confirm Deletion</h3>
+            </div>
+            <div class="modal-body">
+                <p id="confirmMessage" style="margin-bottom:18px;color:#243247;">Are you sure you want to delete this item? This action cannot be undone.</p>
+                <div style="display:flex;justify-content:flex-end;gap:10px;">
+                    <button type="button" class="btn btn-secondary" id="confirmCancelBtn">Cancel</button>
+                    <button type="button" class="btn btn-danger" id="confirmOkBtn">Delete Permanently</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+    <script src="/admin/admin.js"></script>
+</body>
+</html>

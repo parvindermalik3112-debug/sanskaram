@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#102b4e"/>
+      <stop offset="100%" stop-color="#244d77"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg)"/>
+  <rect x="40" y="40" width="520" height="280" rx="10" fill="none" stroke="#eab548" stroke-width="3" stroke-opacity="0.7"/>
+  <text x="300" y="165" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">School of Engineering &amp; Technology</text>
+  <text x="300" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#eab548">Sanskaram University Campus</text>
+  <text x="300" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#dce3eb">Upload official image from Admin Dashboard</text>
+</svg>

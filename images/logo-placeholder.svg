@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <rect width="120" height="120" rx="12" fill="#102b4e"/>
+  <circle cx="60" cy="60" r="46" fill="none" stroke="#eab548" stroke-width="4"/>
+  <text x="60" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="#eab548">SU</text>
+</svg>

@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanskaram University | School of Engineering &amp; Technology</title>
+    <link rel="icon" type="image/png" href="/images/sanskaram-favicon.png">
+    <link rel="stylesheet" href="homestyl.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Rail -->
+    <div class="scroll-progress-track" aria-hidden="true">
+        <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <div class="topbar">
+        <a id="topbarEmail" href="mailto:info@example.com">Email</a>
+        <a id="topbarPhone" href="tel:+911234567890">Phone</a>
+        <a href="#accessibility" id="accessibilityLink">Accessibility</a>
+        <a href="/admin" class="topbar-admin">Admin Portal</a>
+    </div>
+
+    <header class="container header">
+        <div class="university">
+            <div class="logo">
+                <img id="siteLogoImg" src="/images/sanskaram-favicon.png" alt="Sanskaram University Logo">
+            </div>
+            <div>
+                <h1 id="siteUniversityName">Sanskaram University</h1>
+                <p id="siteSchoolName">School of Engineering &amp; Technology</p>
+            </div>
+        </div>
+
+        <form class="search" id="searchForm" role="search">
+            <input id="searchInput" type="search"
+                   placeholder="Search website..."
+                   aria-label="Search website">
+            <button type="submit" aria-label="Search">⌕</button>
+        </form>
+
+        <div class="powered-by">
+            <p id="poweredByLabel">Powered By</p>
+            <img id="poweredByImg" src="/images/powered-by-placeholder.svg" alt="Powered By Logo">
+        </div>
+    </header>
+
+    <nav aria-label="Main navigation" id="mainNav">
+        <div class="container nav-links">
+            <a href="#home" data-nav="home">Home</a>
+            <a href="#about" data-nav="about">About</a>
+            <a href="#academics" data-nav="academics">Academics</a>
+            <a href="#people" data-nav="people">People</a>
+            <a href="#news-section" data-nav="news-section">News &amp; Events</a>
+            <a href="#committee-section" data-nav="committee-section">Committee</a>
+            <a href="#contact-section" data-nav="contact-section">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Floating Chapter Navigation Rail (Desktop Scrollytelling Guide) -->
+    <aside class="chapter-rail" id="chapterRail" aria-label="Story chapters">
+        <a href="#home" class="chapter-dot active" data-chapter-target="home" data-label="01 · Vision"><span class="sr-only">Vision</span></a>
+        <a href="#about" class="chapter-dot" data-chapter-target="about" data-label="02 · Purpose"><span class="sr-only">Purpose</span></a>
+        <a href="#people" class="chapter-dot" data-chapter-target="people" data-label="03 · Leadership"><span class="sr-only">Leadership</span></a>
+        <a href="#peopleDirectory" class="chapter-dot" data-chapter-target="peopleDirectory" data-label="04 · Faculty"><span class="sr-only">Faculty</span></a>
+        <a href="#academics" class="chapter-dot" data-chapter-target="academics" data-label="05 · Pillars"><span class="sr-only">Pillars</span></a>
+        <a href="#documents" class="chapter-dot" data-chapter-target="documents" data-label="06 · PDF Library"><span class="sr-only">PDF Library</span></a>
+        <a href="#assignments" class="chapter-dot" data-chapter-target="assignments" data-label="07 · Assignments"><span class="sr-only">Assignments</span></a>
+        <a href="#news-section" class="chapter-dot" data-chapter-target="news-section" data-label="08 · News & Events"><span class="sr-only">News &amp; Events</span></a>
+        <a href="#committee-section" class="chapter-dot" data-chapter-target="committee-section" data-label="09 · Committees"><span class="sr-only">Committees</span></a>
+        <a href="#contact-section" class="chapter-dot" data-chapter-target="contact-section" data-label="10 · Connect"><span class="sr-only">Connect</span></a>
+    </aside>
+
+    <main>
+        <!-- CHAPTER 01: Full-Viewport Parallax Hero -->
+        <section class="hero story-section" id="home" data-chapter="home">
+            <div class="hero-bg-layer" id="heroBgLayer" aria-hidden="true"></div>
+            <div class="hero-overlay-layer" aria-hidden="true"></div>
+            <div class="container hero-content" id="heroContent">
+                <span class="chapter-eyebrow hero-eyebrow hero-intro-item">Chapter 01 · School of Engineering &amp; Technology</span>
+                <h2 id="heroTitle" class="hero-intro-item">Engineering and Technology</h2>
+                <p id="heroSubtitle" class="hero-intro-item">Shaping Engineers,<br>
+                   Advancing Innovations</p>
+
+                <div class="hero-actions hero-intro-item">
+                    <a href="#about" class="btn">
+                        Begin the Story →
+                    </a>
+                    <a href="#people" class="btn btn-outline">
+                        Meet Our Faculty
+                    </a>
+                </div>
+            </div>
+            <a href="#about" class="scroll-cue" id="scrollCue" aria-label="Scroll down to begin">
+                <span class="scroll-cue-label">Scroll to explore</span>
+                <span class="scroll-cue-line"></span>
+            </a>
+        </section>
+
+        <!-- CHAPTER 02: Sticky Split-Screen Scrollytelling Narrative -->
+        <section id="about" class="story-section about-story-section" data-chapter="about">
+            <div class="container">
+                <div class="chapter-heading reveal">
+                    <span class="chapter-eyebrow">Chapter 02 · Our Purpose</span>
+                    <h2 class="section-title" id="aboutTitle">About the Department</h2>
+                    <div class="underline draw-line"></div>
+                </div>
+
+                <div class="scrolly-split">
+                    <div class="scrolly-steps" id="aboutSteps">
+                        <article class="scrolly-step is-active" data-step="0" data-caption="Foundations of Engineering &amp; Technical Mastery">
+                            <span class="step-index">01</span>
+                            <h3>Technical Knowledge &amp; Curiosity</h3>
+                            <p id="aboutParagraph1">
+                                The School of Engineering and Technology
+                                encourages students to develop technical
+                                knowledge, practical skills, and creativity.
+                            </p>
+                        </article>
+
+                        <article class="scrolly-step" data-step="1" data-caption="Hands-On Labs, Teamwork &amp; Applied Research">
+                            <span class="step-index">02</span>
+                            <h3>Innovation &amp; Real-World Learning</h3>
+                            <p id="aboutParagraph2">
+                                Our department promotes innovation,
+                                teamwork, research, and real-world learning.
+                            </p>
+                        </article>
+
+                        <article class="scrolly-step" data-step="2" data-caption="Open Academic Resources &amp; Mentorship">
+                            <span class="step-index">03</span>
+                            <h3>Built for Tomorrow’s Builders</h3>
+                            <p>
+                                From structured syllabi and lab manuals to active faculty mentorship
+                                and student committees, every resource in this portal supports your
+                                journey from classroom concepts to real-world engineering impact.
+                            </p>
+                            <a href="#documents" class="btn">Explore Department →</a>
+                        </article>
+                    </div>
+
+                    <div class="scrolly-visual-col">
+                        <figure class="scrolly-visual-frame" id="aboutVisualFrame">
+                            <div class="visual-img-wrap" id="aboutVisualSlides">
+                                <img id="aboutImage" class="visual-slide is-active" data-slide="0" src="/images/department-01.jpg" alt="Foundations of Engineering and microelectronics circuit design">
+                                <img class="visual-slide" data-slide="1" src="/images/department-02.jpg" alt="Hands-on engineering lab prototype testing and applied research" loading="eager">
+                                <img class="visual-slide" data-slide="2" src="/images/department-03.jpg" alt="University students collaborating with open academic resources and mentorship" loading="eager">
+                            </div>
+                            <figcaption class="visual-caption">
+                                <span class="visual-step-badge" id="aboutStepBadge">01 / 03</span>
+                                <span id="aboutStepCaption">Foundations of Engineering &amp; Technical Mastery</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <!-- Scroll-Animated Live Campus Metrics Strip -->
+                <div class="metrics-strip reveal" id="metricsStrip">
+                    <div class="metric-item">
+                        <strong class="metric-number" data-count-target="people" id="metricPeople">0</strong>
+                        <span>Faculty &amp; Members</span>
+                    </div>
+                    <div class="metric-item">
+                        <strong class="metric-number" data-count-target="documents" id="metricDocs">0</strong>
+                        <span>Published PDFs</span>
+                    </div>
+                    <div class="metric-item">
+                        <strong class="metric-number" data-count-target="assignments" id="metricAssignments">0</strong>
+                        <span>Academic Materials</span>
+                    </div>
+                    <div class="metric-item">
+                        <strong class="metric-number" data-count-target="news" id="metricNews">0</strong>
+                        <span>News &amp; Events</span>
+                    </div>
+                    <div class="metric-item">
+                        <strong class="metric-number" data-count-target="committees" id="metricCommittees">0</strong>
+                        <span>Committees</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CHAPTER 03 & 04: Editorial Leadership Spotlight + People Directory -->
+        <section class="dean-section story-section" id="people" data-chapter="people">
+            <div class="container">
+                <div class="chapter-heading reveal">
+                    <span class="chapter-eyebrow">Chapter 03 · Leadership</span>
+                    <h2 class="section-title" id="deanSectionTitle">
+                        Message from the Dean / HOD
+                    </h2>
+                    <div class="underline draw-line"></div>
+                </div>
+
+                <div class="dean-spotlight reveal" id="featuredDeanCard">
+                    <div class="dean-portrait-wrap" id="deanPortraitWrap">
+                        <img
+                            id="deanPhoto"
+                            src="/images/person-placeholder.svg"
+                            alt="Dean profile">
+                    </div>
+
+                    <div class="dean-copy">
+                        <span class="quote-mark" aria-hidden="true">“</span>
+                        <p id="deanMessagePreview" class="dean-quote">
+                            Welcome to the School of Engineering
+                            and Technology. Our mission is to
+                            encourage curiosity, technical
+                            excellence, and responsible innovation.
+                        </p>
+
+                        <h3 id="deanHeading">
+                            Prof. (Name)<br>
+                            Dean, Engineering &amp; Technology
+                        </h3>
+
+                        <button type="button" class="btn" id="readDeanMessageBtn">
+                            Read Full Message →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- CHAPTER 04: Dynamic Expandable People Directory -->
+                <div class="directory-block story-section" id="peopleDirectory" data-chapter="peopleDirectory">
+                    <div class="subsection-header reveal">
+                        <div>
+                            <span class="chapter-eyebrow">Chapter 04 · The People Behind the Vision</span>
+                            <h3 class="subsection-title">Faculty &amp; People Directory</h3>
+                            <p class="subsection-subtitle">Browse faculty, leadership, researchers, and staff members.</p>
+                        </div>
+                        <span class="count-badge" id="peopleCountBadge">0 Members</span>
+                    </div>
+
+                    <div class="filter-bar reveal">
+                        <input type="search" id="peopleSearchInput" class="filter-input" placeholder="Search by name, designation, specialization...">
+                        <select id="peopleCategoryFilter" class="filter-select" aria-label="Filter people by category">
+                            <option value="">All Categories</option>
+                        </select>
+                        <select id="peopleDepartmentFilter" class="filter-select" aria-label="Filter people by department">
+                            <option value="">All Departments</option>
+                        </select>
+                        <button type="button" id="peopleClearBtn" class="btn btn-sm btn-secondary">Reset</button>
+                    </div>
+
+                    <div id="peopleStatus" class="status-area"></div>
+                    <div id="peopleGrid" class="people-grid"></div>
+                    <div id="peoplePagination" class="pagination"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CHAPTER 05: Three Pillars Band -->
+        <section id="academics" class="story-section pillars-band" data-chapter="academics">
+            <div class="container">
+                <div class="chapter-heading chapter-heading-center reveal">
+                    <span class="chapter-eyebrow eyebrow-light">Chapter 05 · Explore the Portal</span>
+                    <h2 class="section-title section-title-light">Three Pillars of Department Life</h2>
+                    <div class="underline underline-center draw-line"></div>
+                </div>
+
+                <div class="cards pillars-grid">
+                    <article class="card pillar-card card-interactive reveal" data-delay="0" data-scroll-target="#documents">
+                        <span class="pillar-num">I</span>
+                        <div class="card-meta" id="cardAcademicsCount">Loading...</div>
+                        <h3>Academics</h3>
+                        <p id="academicsCardText">Explore courses and academic programmes.</p>
+                        <div class="card-actions">
+                            <a href="#documents" class="card-link">PDF Library →</a>
+                            <a href="#assignments" class="card-link">Assignments →</a>
+                        </div>
+                    </article>
+
+                    <article class="card pillar-card card-interactive reveal" data-delay="120" id="news" data-scroll-target="#news-section">
+                        <span class="pillar-num">II</span>
+                        <div class="card-meta" id="cardNewsCount">Loading...</div>
+                        <h3>News &amp; Events</h3>
+                        <p id="newsCardText">Discover announcements, workshops, and events.</p>
+                        <div class="card-actions">
+                            <a href="#news-section" class="card-link">View Updates →</a>
+                        </div>
+                    </article>
+
+                    <article class="card pillar-card card-interactive reveal" data-delay="240" id="committee" data-scroll-target="#committee-section">
+                        <span class="pillar-num">III</span>
+                        <div class="card-meta" id="cardCommitteeCount">Loading...</div>
+                        <h3>Committee</h3>
+                        <p id="committeeCardText">Learn about committees and student activities.</p>
+                        <div class="card-actions">
+                            <a href="#committee-section" class="card-link">Explore Committees →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CHAPTER 06: Dynamic PDF & Document Library -->
+        <section class="alt-section story-section" id="documents" data-chapter="documents">
+            <div class="container">
+                <div class="subsection-header reveal">
+                    <div>
+                        <span class="chapter-eyebrow">Chapter 06 · Knowledge Archive</span>
+                        <h2 class="section-title">Documents &amp; PDF Library</h2>
+                        <div class="underline draw-line"></div>
+                        <p class="subsection-subtitle">View and download official syllabi, circulars, handbooks, and publications.</p>
+                    </div>
+                    <span class="count-badge" id="docsCountBadge">0 Documents</span>
+                </div>
+
+                <div class="filter-bar reveal">
+                    <input type="search" id="docsSearchInput" class="filter-input" placeholder="Search documents, tags, or filenames...">
+                    <select id="docsCategoryFilter" class="filter-select" aria-label="Filter documents by category">
+                        <option value="">All Categories</option>
+                    </select>
+                    <select id="docsFolderFilter" class="filter-select" aria-label="Filter documents by folder">
+                        <option value="">All Folders</option>
+                    </select>
+                    <button type="button" id="docsClearBtn" class="btn btn-sm btn-secondary">Reset</button>
+                </div>
+
+                <div id="docsStatus" class="status-area"></div>
+                <div id="docsList" class="resource-grid"></div>
+                <div id="docsPagination" class="pagination"></div>
+            </div>
+        </section>
+
+        <!-- CHAPTER 07: Dynamic Assignments & Academic Materials -->
+        <section id="assignments" class="story-section" data-chapter="assignments">
+            <div class="container">
+                <div class="subsection-header reveal">
+                    <div>
+                        <span class="chapter-eyebrow">Chapter 07 · Coursework &amp; Labs</span>
+                        <h2 class="section-title">Assignments &amp; Academic Materials</h2>
+                        <div class="underline draw-line"></div>
+                        <p class="subsection-subtitle">Filter coursework, lab manuals, notes, and question papers by subject or semester.</p>
+                    </div>
+                    <span class="count-badge" id="assignmentsCountBadge">0 Materials</span>
+                </div>
+
+                <div class="filter-bar reveal">
+                    <input type="search" id="assignmentsSearchInput" class="filter-input" placeholder="Search title, subject, or course code...">
+                    <select id="assignmentsTypeFilter" class="filter-select" aria-label="Filter by material type">
+                        <option value="">All Types</option>
+                        <option value="assignment">Assignment</option>
+                        <option value="notes">Lecture Notes</option>
+                        <option value="syllabus">Syllabus</option>
+                        <option value="lab_manual">Lab Manual</option>
+                        <option value="question_paper">Question Paper</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <select id="assignmentsSemesterFilter" class="filter-select" aria-label="Filter by semester">
+                        <option value="">All Semesters</option>
+                    </select>
+                    <select id="assignmentsSubjectFilter" class="filter-select" aria-label="Filter by subject">
+                        <option value="">All Subjects</option>
+                    </select>
+                    <button type="button" id="assignmentsClearBtn" class="btn btn-sm btn-secondary">Reset</button>
+                </div>
+
+                <div id="assignmentsStatus" class="status-area"></div>
+                <div id="assignmentsList" class="resource-grid"></div>
+                <div id="assignmentsPagination" class="pagination"></div>
+            </div>
+        </section>
+
+        <!-- CHAPTER 08: Dynamic News & Events -->
+        <section class="alt-section story-section" id="news-section" data-chapter="news-section">
+            <div class="container">
+                <div class="subsection-header reveal">
+                    <div>
+                        <span class="chapter-eyebrow">Chapter 08 · Campus Pulse</span>
+                        <h2 class="section-title">News, Events &amp; Workshops</h2>
+                        <div class="underline draw-line"></div>
+                        <p class="subsection-subtitle">Stay updated with departmental announcements and upcoming activities.</p>
+                    </div>
+                    <span class="count-badge" id="newsCountBadge">0 Updates</span>
+                </div>
+
+                <div class="filter-bar reveal">
+                    <input type="search" id="newsSearchInput" class="filter-input" placeholder="Search news or events...">
+                    <select id="newsTypeFilter" class="filter-select" aria-label="Filter by event type">
+                        <option value="">All Updates</option>
+                        <option value="announcement">Announcements</option>
+                        <option value="news">News</option>
+                        <option value="event">Events</option>
+                        <option value="workshop">Workshops</option>
+                    </select>
+                    <button type="button" id="newsClearBtn" class="btn btn-sm btn-secondary">Reset</button>
+                </div>
+
+                <div id="newsStatus" class="status-area"></div>
+                <div id="newsGrid" class="news-grid"></div>
+                <div id="newsPagination" class="pagination"></div>
+            </div>
+        </section>
+
+        <!-- CHAPTER 09: Dynamic Committees -->
+        <section id="committee-section" class="story-section" data-chapter="committee-section">
+            <div class="container">
+                <div class="subsection-header reveal">
+                    <div>
+                        <span class="chapter-eyebrow">Chapter 09 · Community &amp; Leadership</span>
+                        <h2 class="section-title">Committees &amp; Student Activities</h2>
+                        <div class="underline draw-line"></div>
+                        <p class="subsection-subtitle">Departmental committees, academic boards, and technical student chapters.</p>
+                    </div>
+                    <span class="count-badge" id="committeeCountBadge">0 Committees</span>
+                </div>
+
+                <div id="committeeStatus" class="status-area"></div>
+                <div id="committeeGrid" class="cards"></div>
+            </div>
+        </section>
+
+        <!-- CHAPTER 10: Contact Inquiry Closing Chapter -->
+        <section class="alt-section story-section" id="contact-section" data-chapter="contact-section">
+            <div class="container contact-grid">
+                <div class="reveal">
+                    <span class="chapter-eyebrow">Chapter 10 · Connect With Us</span>
+                    <h2 class="section-title">Contact the Department</h2>
+                    <div class="underline draw-line"></div>
+                    <p class="contact-desc">Have questions about programmes, faculty, academic materials, or events? Send us a message directly.</p>
+                    <div class="contact-details">
+                        <p><strong>Email:</strong> <a id="contactEmailText" href="mailto:info@example.com">info@example.com</a></p>
+                        <p><strong>Phone:</strong> <a id="contactPhoneText" href="tel:+911234567890">+911234567890</a></p>
+                        <p><strong>Address:</strong> <span id="contactAddressText">Sanskaram University, Jhajjar, Haryana</span></p>
+                    </div>
+                </div>
+
+                <form id="contactForm" class="contact-form reveal" data-delay="120">
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label for="contactName">Full Name *</label>
+                            <input id="contactName" name="name" type="text" required placeholder="Your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address *</label>
+                            <input id="contactEmail" name="email" type="email" required placeholder="you@example.com">
+                        </div>
+                    </div>
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label for="contactPhone">Phone (Optional)</label>
+                            <input id="contactPhone" name="phone" type="tel" placeholder="+91...">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Subject</label>
+                            <input id="contactSubject" name="subject" type="text" placeholder="Inquiry subject">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">Message *</label>
+                        <textarea id="contactMessage" name="message" rows="4" required placeholder="Write your message here..."></textarea>
+                    </div>
+                    <div id="contactFeedback" class="form-feedback" aria-live="polite"></div>
+                    <button type="submit" id="contactSubmitBtn" class="btn">Send Message →</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container">
+            <p>
+                © <span id="year"></span>
+                <span id="footerUniversityName">Sanskaram University</span> |
+                <span id="footerSchoolName">School of Engineering &amp; Technology</span>
+            </p>
+            <p id="footerNote">Designed for desktop, tablet, and mobile.</p>
+            <p class="footer-links">
+                <a href="#home">Back to Top</a>
+                <span>•</span>
+                <a href="#documents">PDF Library</a>
+                <span>•</span>
+                <a href="#assignments">Assignments</a>
+                <span>•</span>
+                <a href="/admin">Admin Dashboard</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Universal Modal (Person profile, PDF viewer, News detail, Search results, Accessibility) -->
+    <div id="modalBackdrop" class="modal-backdrop" hidden>
+        <div class="modal-dialog" id="modalDialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <div class="modal-header">
+                <h3 id="modalTitle">Details</h3>
+                <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">×</button>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+    <script src="homes.js"></script>
+</body>
+</html>
